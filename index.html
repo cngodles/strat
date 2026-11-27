@@ -1,38 +1,39 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-  <title>Testing Strat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strat – Demo</title>
   <link rel="stylesheet" href="css/strat.css">
 </head>
 <body>
   <main>
-    <h2>Sample Data</h2>
-    <div class="layer" style="background-image: url(svg/627.svg); height:50px; background-color: aquamarine;"></div>
-    <div class="layer" style="background-image: url(svg/623.svg); height:150px; background-color: yellow;"></div>
-    <div class="layer" style="background-image: url(svg/607.svg); height:70px; background-color: lightblue;"></div>
-    <div class="layer" style="background-image: url(svg/638.svg); height:90px; background-color: pink;"></div>
-    <div class="layer" style="background-image: url(svg/616.svg); height:50px; background-color: moccasin;"></div>
+    <h1>Strat demo</h1>
+
+    <h2>Hand-written layers</h2>
+    <div class="strat-column">
+      <div class="layer" style="background-image: url(svg/627.svg); height: 50px; background-color: aquamarine;"></div>
+      <div class="layer" style="background-image: url(svg/623.svg); height: 150px; background-color: yellow;"></div>
+      <div class="layer" style="background-image: url(svg/607.svg); height: 70px; background-color: lightblue;"></div>
+      <div class="layer" style="background-image: url(svg/638.svg); height: 90px; background-color: pink;"></div>
+      <div class="layer" style="background-image: url(svg/616.svg); height: 50px; background-color: moccasin;"></div>
+    </div>
+
+    <h2>Generated from data</h2>
+    <section id="loadStrat" class="strat-column"></section>
   </main>
-  <h2>Generated Data</h2>
-  <section id="loadStrat"></section>
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"
-		integrity="sha384-vk5WoKIaW/vJyUAd9n/wmopsmNhiy+L2Z+SBxGYnUkunIxVxAv/UtMOhba/xskxh"
-		crossorigin="anonymous" defer></script>
-	<script src="js/strat.js" defer></script>
-	<script type="module">
-	var stratData = {
-		seq:[
-			{"name":"layer1","height":"36", "type":"627", "color":"blue"},
-      {"name":"layer2","height":"136", "type":"633", "color":"green"},
-      {"name":"layer3","height":"100", "type":"624", "color":"yellow"},
-      {"name":"layer4","height":"70", "type":"619", "color":"gray"}
-		]
-	}
-	$(document).ready(function(){
-		Strat.renderStratColumn(document.getElementById("loadStrat"), stratData);
-	});
-	</script>
+
+  <script src="js/strat.js"></script>
+  <script>
+    var stratData = {
+      seq: [
+        { name: "layer1", height: 36,  type: "627", color: "blue" },
+        { name: "layer2", height: 136, type: "633", color: "green" },
+        { name: "layer3", height: 100, type: "624", color: "yellow" },
+        { name: "layer4", height: 70,  type: "619", color: "gray" }
+      ]
+    };
+    Strat.renderStratColumn(document.getElementById("loadStrat"), stratData);
+  </script>
 </body>
 </html>

@@ -1,2 +1,25 @@
-body { margin: 0; }
-.layer { background-size: 140px 140px; }
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #fff;
+  color: #222;
+}
+
+main {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.strat-column {
+  border: 1px solid #222;
+}
+
+.layer {
+  background-size: 140px 140px;
+}
+
+/* Thin seams between layers without changing their rendered heights. */
+.layer + .layer {
+  box-shadow: inset 0 1px 0 rgba(0, 0, 0, 0.35);
+}

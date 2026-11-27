@@ -1,56 +1,49 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-  <title>Testing Strat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strat – 40°36′30″N 79°33′38″W</title>
   <link rel="stylesheet" href="css/strat.css">
 </head>
 <body>
-  <h2>Generated Data</h2>
   <main>
-  <section id="loadStrat"></section>
+    <h1>Section at 40°36′30″N, 79°33′38″W</h1>
+    <section id="loadStrat" class="strat-column"></section>
   </main>
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"
-		integrity="sha384-vk5WoKIaW/vJyUAd9n/wmopsmNhiy+L2Z+SBxGYnUkunIxVxAv/UtMOhba/xskxh"
-		crossorigin="anonymous" defer></script>
-	<script src="js/strat.js" defer></script>
-	<script type="module">
-	var stratData = {
-		seq:[
-			{"name":"layer1","height":"240", "type":"619", "color":"blue"},
-      {"name":"layer1","height":"24", "type":"619", "color":"gray"},
-      {"name":"layer1","height":"12", "type":"619", "color":"yellow"},
-      {"name":"layer1","height":"8", "type":"619", "color":"blue"},
-      {"name":"layer2","height":"3", "type":"627", "color":"green"},
-      {"name":"layer3","height":"16", "type":"619", "color":"yellow"},
-      {"name":"layer3","height":"3", "type":"619", "color":"yellow"},
-      {"name":"layer3","height":"6", "type":"627", "color":"green"},
-      {"name":"layer3","height":"87", "type":"619", "color":"yellow"},
-      {"name":"layer3","height":"1", "type":"658", "color":"gray"},
-      
-      {"name":"layer3","height":"102", "type":"608", "color":"yellow"},
-      
-      {"name":"layer3","height":"105", "type":"620", "color":"green"},
-      {"name":"layer3","height":"177", "type":"619", "color":"yellow"},
-      
-      {"name":"layer3","height":"2", "type":"620", "color":"blue"},
-      {"name":"layer3","height":"18", "type":"620", "color":"green"},
-      {"name":"layer3","height":"14", "type":"627", "color":"yellow"},
-      {"name":"layer3","height":"58", "type":"620", "color":"gray"},
-      {"name":"layer3","height":"28", "type":"620", "color":"green"},
-      {"name":"layer3","height":"9", "type":"619", "color":"yellow"},
-      
-      {"name":"layer3","height":"30", "type":"620", "color":"gray"},
-      {"name":"layer3","height":"318", "type":"607", "color":"green"},
-      {"name":"layer3","height":"230", "type":"619", "color":"yellow"},
-      {"name":"layer3","height":"3", "type":"619", "color":"green"},
-      {"name":"Coal","height":"35", "type":"658", "color":"gray"}
-		]
-	}
-	$(document).ready(function(){
-		Strat.renderStratColumn(document.getElementById("loadStrat"), stratData);
-	});
-	</script>
+
+  <script src="js/strat.js"></script>
+  <script>
+    // Listed top to bottom.
+    var stratData = {
+      seq: [
+        { name: "layer1", height: 240, type: "619", color: "blue" },
+        { name: "layer1", height: 24,  type: "619", color: "gray" },
+        { name: "layer1", height: 12,  type: "619", color: "yellow" },
+        { name: "layer1", height: 8,   type: "619", color: "blue" },
+        { name: "layer2", height: 3,   type: "627", color: "green" },
+        { name: "layer3", height: 16,  type: "619", color: "yellow" },
+        { name: "layer3", height: 3,   type: "619", color: "yellow" },
+        { name: "layer3", height: 6,   type: "627", color: "green" },
+        { name: "layer3", height: 87,  type: "619", color: "yellow" },
+        { name: "layer3", height: 1,   type: "658", color: "gray" },
+        { name: "layer3", height: 102, type: "608", color: "yellow" },
+        { name: "layer3", height: 105, type: "620", color: "green" },
+        { name: "layer3", height: 177, type: "619", color: "yellow" },
+        { name: "layer3", height: 2,   type: "620", color: "blue" },
+        { name: "layer3", height: 18,  type: "620", color: "green" },
+        { name: "layer3", height: 14,  type: "627", color: "yellow" },
+        { name: "layer3", height: 58,  type: "620", color: "gray" },
+        { name: "layer3", height: 28,  type: "620", color: "green" },
+        { name: "layer3", height: 9,   type: "619", color: "yellow" },
+        { name: "layer3", height: 30,  type: "620", color: "gray" },
+        { name: "layer3", height: 318, type: "607", color: "green" },
+        { name: "layer3", height: 230, type: "619", color: "yellow" },
+        { name: "layer3", height: 3,   type: "619", color: "green" },
+        { name: "Coal",   height: 35,  type: "658", color: "gray" }
+      ]
+    };
+    Strat.renderStratColumn(document.getElementById("loadStrat"), stratData);
+  </script>
 </body>
 </html>
